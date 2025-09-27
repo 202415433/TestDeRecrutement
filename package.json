@@ -1,0 +1,16 @@
+{
+  "name": "calculateur-date-echeance",
+  "version": "1.0.0",
+  "description": "Mon calculateur de date d'echeance pour le test technique",
+  "main": "src/CalculateurDateEcheance.js",
+  "scripts": {
+    "test": "node tests/runTests.js",
+    "test:verbose": "node tests/runTests.js --verbose"
+  },
+  "keywords": ["date", "echeance", "test-technique"],
+  "author": "Un etudiant motive",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
